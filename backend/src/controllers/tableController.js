@@ -16,7 +16,7 @@ const getDayRange = (dateStr) => {
 
 // Helper to generate QR data URL for table
 const generateTableQRCode = async (tableToken, tableNumber) => {
-  const clientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
+  const clientUrl = process.env.CLIENT_URL || 'https://venzocafe.vercel.app';
   const orderUrl = `${clientUrl}/order?tableToken=${tableToken}`;
   return await QRCode.toDataURL(orderUrl, {
     width: 320,
